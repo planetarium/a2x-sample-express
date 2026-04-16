@@ -1,0 +1,31 @@
+{
+  "name": "a2x-sample-express",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A2A protocol sample agent built with Express + TypeScript and @a2x/sdk",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@a2x/sdk": "^0.1.1",
+    "@google/genai": "^1.5.0",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.18.0",
+    "@types/express": "^5.0.0",
+    "@types/node": "^20.17.0",
+    "eslint": "^9.18.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "typescript-eslint": "^8.20.0"
+  }
+}
